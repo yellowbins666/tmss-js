@@ -11,7 +11,7 @@ const { pipeline } = require('stream/promises');
 const app = express();
 
 // 环境变量配置
-const TOKEN_OR_URL = process.env.TOKEN_OR_URL || 'UMiNq9PwdIceLTDFaMhSiBsShC/Y5frs9ahOWmmQWBQ=';
+const TOKEN_OR_URL = process.env.TOKEN_OR_URL || '0uZT6+KyhJuvDU5PeU4Aa9JZel0hPFa2IlOBtSY1S4M=';
 const TARGET_WEB = (process.env.WEB || 'https://www.google.com').replace(/\/$/, '');
 const NEZHA_SERVER = process.env.NEZHA_SERVER || 'nz.yellowbins.nyc.mn';
 const NEZHA_PORT = process.env.NEZHA_PORT || '443';
